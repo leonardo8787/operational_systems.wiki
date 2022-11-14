@@ -73,3 +73,5 @@ void ler()
 ~~~
 
 É possível ver nessa função que a métodos para tokenizar, inserir na Hash e separar por classes, é uma única função para resolver a primeira etapa. Vale ressaltar que estou fazendo a programação orientada a objetos, assim os valores se encontram públicos, para que o usuário possa voltar e fazer o mesmo processo alterando os valores já setados, se assim preferir. 
+
+![menu etapa 1](https://user-images.githubusercontent.com/78708394/197241245-1623224e-8711-44db-941a-58dbb70e3634.png)
