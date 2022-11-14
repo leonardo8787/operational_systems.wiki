@@ -65,3 +65,9 @@ void combinate(vector<string> vector, int perm[], int index, int n, int k)
 
 Após feitas as combinações eu uso uma outra função para printar, mas a lógica de combinação está toda na função acima.
 
+Ilustração: <p>
+
+![etapa 2](https://user-images.githubusercontent.com/78708394/197240421-2064cae4-452f-4952-90e4-0c1c3ac61665.png)
+
+<strong>Menu</strong><p>
+![menu etapa 2](https://user-images.githubusercontent.com/78708394/197241288-577cec32-de0a-4f89-a259-23d82bed7302.png)
