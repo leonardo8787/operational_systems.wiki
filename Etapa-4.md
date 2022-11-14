@@ -38,3 +38,10 @@ void cashHash(){
     std::cout << "tempo: " << elapsed_seconds.count() <<endl;
 }
 ~~~
+
+Ilustração: <p>
+
+![etapa 4](https://user-images.githubusercontent.com/78708394/197239728-617f40e4-7960-46ec-87a1-bbe6236eb0f9.png)
+
+<strong>Menu</strong><p>
+![menu etapa 4](https://user-images.githubusercontent.com/78708394/197241358-54ce980a-da46-4f06-808a-0beaf65d6048.png)
