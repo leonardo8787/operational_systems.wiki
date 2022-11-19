@@ -55,7 +55,8 @@ Para resolução da etapa 1 usei um "unoder_map" para ser a hash dos itens D, no
 <strong>Menu</strong><p>
 Através do menu é possível acessar cada processo individualmente, foi melhor fazer dessa forma para que fosse obtido o resultado visual das iterações entre processos, assim é necessário que o usuário clique em todas as opções em ordem crescente, para que tenha o resultado de cada processo individualmente e seja carregado para os processos subsequêntes, assim se o usuário pular uma opção os processos não estarão carregados para exucição desta. Isso vale para todas as etapas.<p>
 
-![menu etapa 1](https://user-images.githubusercontent.com/78708394/197241245-1623224e-8711-44db-941a-58dbb70e3634.png)
+![image](https://user-images.githubusercontent.com/78708394/202825228-8aeb1acc-e8ec-4da3-966b-553194d46f5d.png)
+
 
 
 <h2>Resolução Etapa 2</h2>
@@ -63,7 +64,8 @@ Através do menu é possível acessar cada processo individualmente, foi melhor 
 ![etapa 2](https://user-images.githubusercontent.com/78708394/197240421-2064cae4-452f-4952-90e4-0c1c3ac61665.png)
 
 <strong>Menu</strong><p>
-![menu etapa 2](https://user-images.githubusercontent.com/78708394/197241288-577cec32-de0a-4f89-a259-23d82bed7302.png)
+![image](https://user-images.githubusercontent.com/78708394/202825254-7650bf9d-1594-4471-9911-0826c198c7da.png)
+
 
 
 <h2>Resolução Etapa 3</h2>
@@ -71,14 +73,16 @@ Através do menu é possível acessar cada processo individualmente, foi melhor 
 ![etapa 3](https://user-images.githubusercontent.com/78708394/197240533-71488f10-6607-4af8-9257-9c2b4a9dd133.png)
 
 <strong>Menu</strong><p>
-![menu etapa 3](https://user-images.githubusercontent.com/78708394/197241332-dfa3a214-2308-474e-ac20-f8135f97caf6.png)
+![image](https://user-images.githubusercontent.com/78708394/202825277-7da66bfb-a775-417b-a832-ac57c1491dfa.png)
+
 
 <h2>Resolução Etapa 4</h2>
 
 ![etapa 4](https://user-images.githubusercontent.com/78708394/197239728-617f40e4-7960-46ec-87a1-bbe6236eb0f9.png)
 
 <strong>Menu</strong><p>
-![menu etapa 4](https://user-images.githubusercontent.com/78708394/197241358-54ce980a-da46-4f06-808a-0beaf65d6048.png)
+![image](https://user-images.githubusercontent.com/78708394/202825301-19b475ea-8c13-4507-8a60-4a657845ee96.png)
+
 
 <h2>Método usado para calcular tempo de execução de algoritmo</h2>
 
