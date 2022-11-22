@@ -131,6 +131,14 @@ Na imagem acima é possível ver o tempo como fator de continuidade do processam
 
 ![image](https://user-images.githubusercontent.com/78708394/202824167-6f08f55a-659a-4066-80f8-61eed3c6e8d9.png)
 
+<h2>Medida de Tempo de execução</h2>
+
+Com a produção do projeto pude perceber que o escalonamento por colunas foi bem mais rápido do que o FIFO, a diferença é gritante. Já em relação ao tempo de compilação fiz uma tabela com os tempos de compilação, tirei 10 casos de teste para tirar a média e o desvio padrão do software.
+
+| Escalonador     | Tempo 1 | Tempo 2 | Tempo 3 | Tempo 4 | Tempo 5 | Tempo 6 | Tempo 7 | Tempo 8 | Tempo 9 | Tempo 10 | Média | Desvio Padrão |
+|-----------------|---------|---------|---------|---------|---------|---------|---------|---------|---------|----------|-------|---------------| 
+| FIFO            |     0.0820999    |    0.0848889     |     0.0814043    |     0.0799272    |     0.079367    |    0.0828843     |   0.0813845      |     0.0850733    |     0.095903    |      0.0859479    |    0.083888029   |               | 
+| Multiplas Filas |    0.00217943     |     0.00313444    |     0.00228653    |     0.00506976    |     0.00292654    |   0.00303113      |     0.00225543    |    0.00230143     |     0.00286863    |     0.00214703     |    0.002820035   |               |
 
 <h2>Comentários finais</h2>
 
