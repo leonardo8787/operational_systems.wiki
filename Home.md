@@ -137,8 +137,8 @@ Com a produção do projeto pude perceber que o escalonamento por colunas foi be
 
 | Escalonador     | Tempo 1 | Tempo 2 | Tempo 3 | Tempo 4 | Tempo 5 | Tempo 6 | Tempo 7 | Tempo 8 | Tempo 9 | Tempo 10 | Média | Desvio Padrão |
 |-----------------|---------|---------|---------|---------|---------|---------|---------|---------|---------|----------|-------|---------------| 
-| FIFO            |     0.0820999    |    0.0848889     |     0.0814043    |     0.0799272    |     0.079367    |    0.0828843     |   0.0813845      |     0.0850733    |     0.095903    |      0.0859479    |    0.083888029   |    0.0048           | 
-| Multiplas Filas |    0.00217943     |     0.00313444    |     0.00228653    |     0.00506976    |     0.00292654    |   0.00303113      |     0.00225543    |    0.00230143     |     0.00286863    |     0.00214703     |    0.002820035   |       0.0009        |
+| FIFO            |     0.0752393    |    0.10263    |     0.0746101    |     0.0798161    |   0.075061      |     0.081183    |    0.100569    |    0.0860582     |    0.0749308     |     0.0764774     |    0.08265749   |      0.0106         | 
+| Multiplas Filas |    0.0735228     |    0.0764604    |     0.108182    |     0.073132    |    0.105177     |     0.0730909    |     0.0753045    |    0.0723516     |    0.0738657     |     0.0735181     |    0.0804605   |       0.0139        |
 
 
 No que tange o custo associado ao uso de threads, há uma oscilação ao aumentar o número de threads, no qual não é algo controlável com o uso de poucos dados. Para entender melhor o problema vamos entrar nas preempções. Em computação, preemptividade é o ato de interromper temporariamente uma tarefa executada por um sistema computacional, sem exigir sua cooperação, e com a intenção de retomar à tarefa posteriormente. Tais mudanças da tarefa executada são conhecidas como trocas de contexto. Normalmente, é realizada por uma tarefa pprivilegiada ou parte do sistema conhecido como escalonador preemptivo, que tem o poder de antecipar, interromper e, posteriormente, retomar outras tarefas no sistema.
