@@ -46,6 +46,9 @@ make j(número de núcleos disponíveis do seu computador)
 
 Para saber a quantidade de núcleos do seu computador basta jogar as informações do seu processador na internet!!!
 
+<h2>Comentários iniciais</h2>
+
+O código foi produzindo printando todos os dados para o usuário podermos analisar toda iteração do código, entretanto, como é feita uma análise de tempo de execução do código junto ao seu processo de escalonamento comentei todo "cout" do código, assim se quiser visualizar tudo que acontece a cada etapa basta descomentar os "couts". Vale ressaltar também que a primeira opção do menu não mostra as iterações se não descomentar os prints também.
 
 <h2>Resuloções Etapa 1</h2>
 
